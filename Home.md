@@ -4,6 +4,8 @@ Welcome to the QueryArena wiki!
 
 [QueryArena Live]()
 
-+ [MVP list](mvp-list)
-+ [Schema](schema)
-+ [State Shape](state-shape)
+* [MVP list](mvp-list)
+* [Schema](schema)
+* [Sample State](sample-state)
+* [Frontend Routes](frontend-routes)
+* [Backend Routes](backend-routes)
