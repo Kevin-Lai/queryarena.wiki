@@ -1,1 +1,1 @@
-Welcome to the queryarena wiki!
+Welcome to the QueryArena wiki!
