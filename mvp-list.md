@@ -19,4 +19,6 @@ QueryArena, a Quora clone, is a web application that allows users to ask questio
 * Users can search for questions
 ## 6. Topics/Tags
 * Questions have associated topics/tags
+* Users can add tags to questions by either selecting a pre-existing tag or creating a new tag
+* Users can create new tags if those tags do not exist yet
 ## 7. Production README
