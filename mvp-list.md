@@ -25,4 +25,4 @@ QueryArena, a Quora clone, is a web application that allows users to ask questio
 * Users can create new tags if those tags do not exist yet
 ## 7. Production README
 * README that provides details and information regarding the application
-* README helps the user to understand the applications uses and features
+* README helps the user to understand the application's uses and features
