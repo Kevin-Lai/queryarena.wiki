@@ -1,5 +1,5 @@
 # MVP List
-QueryArea, a Quora clone, is a web application that allows users to ask questions and share answers.
+QueryArena, a Quora clone, is a web application that allows users to ask questions and share answers.
 
 ## 1. Hosting on Heroku
 * This web application will be hosted on Heroku and will allow users to access the web application through the Internet.
@@ -12,7 +12,11 @@ QueryArea, a Quora clone, is a web application that allows users to ask question
 * Users can see questions
 ## 4. Answers/comments on answers
 * Signed-in users can post answers on questions
-* 
+* Signed-in users can leave comments on answers
+* Users can see answers on questions
+* Users can see comments on answers
 ## 5. Search Questions
+* Users can search for questions
 ## 6. Topics/Tags
+* Questions have associated topics/tags
 ## 7. Production README
