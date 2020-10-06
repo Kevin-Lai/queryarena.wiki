@@ -71,5 +71,6 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
+* `tag_id` references `tags`
 * `question_id` references `questions`
 * index on `[:tag_id, :question_id], unique: true`
