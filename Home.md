@@ -6,4 +6,4 @@ Welcome to the QueryArena wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
-+ [Sample State](sample-state)
++ [State Shape](state-shape)
