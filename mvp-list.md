@@ -7,6 +7,7 @@ QueryArena, a Quora clone, is a web application that allows users to ask questio
 ## 2. Account creation and sign-in (2 days)
 * Users can sign up, sign in, sign out
 * Users cannot use certain features without signing in (creating questions & posting answers)
+* Users can use a demo login to try out the site
 ## 3. Questions (2 days)
 * Signed-in users can create and post questions
 * Signed-in users can edit their own existing questions
