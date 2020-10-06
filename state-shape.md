@@ -1,22 +1,21 @@
 ```js
 {
-entities : {
+ entities : {
 
-}
+ }
 
-session : {
+ session : {
 
-}
+ }
 
-ui : {
-
-
-}
-
-errors : {
+ ui : {
 
 
-}
+ }
 
+ errors : {
+
+
+ }
 
 }
