@@ -59,8 +59,17 @@
 |-----------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
 | `body` | string    | not null              |
-| `question_id`   | integer    | not null              |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
+## `tags_on_questions`
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| `id`              | integer   | not null, primary key |
+| `tag_id` | integer    | not null              |
+| `question_id` | integer    | not null              |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 * `question_id` references `questions`
+* index on `[:tag_id, :question_id], unique: true`
