@@ -15,10 +15,10 @@ QueryArena, a Quora clone, is a web application that allows users to ask questio
 ## 4. Answers (2 days) - (CRUD)
 * Signed-in users can create/read/update/delete their own answers on questions
 * Users can see answers on questions
-## 5. Search Questions (1 days)
+## 5. Search Questions (1 day)
 * Users can search for questions
 * Users can find questions using exact text or through topics/tags
-## 6. User's Profile Page/Feed (1 days)
+## 6. User's Profile Page/Feed (1 day)
 * Signed-in users can see the questions that they created or answered
 ## 7. Production README (0.5 days)
 * README that provides details and information regarding the application
