@@ -23,10 +23,10 @@ QueryArena, a Quora clone, is a web application that allows users to ask questio
 ## 7. Production README (0.5 days)
 * README that provides details and information regarding the application
 * README helps the user to understand the application's uses and features
-## (BONUS) 8. Comments on Answers
+## (BONUS) 8. Comments on Answers (3 days)
 * Signed-in users can leave comments on answers
 * Users can see comments on answers
-## (BONUS) 9. Topics/Tags
+## (BONUS) 9. Topics/Tags (3 days)
 * Questions have associated topics/tags
 * Users can add tags to questions by either selecting a pre-existing tag or creating a new tag
 * Users can create new tags if those tags do not exist yet
