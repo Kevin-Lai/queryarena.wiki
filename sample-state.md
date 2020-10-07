@@ -21,14 +21,14 @@
 		lname: "Checks"
       },
     },
-	questions: {
+    questions: {
 	  1: {
 	    id: 1,
 		body: "Do starfishes have noses?",
 		userId: 1
 	  }
 	},
-	answers: {
+    answers: {
 	  1: {
 	    id: 1,
 		body: "Yes",
@@ -42,7 +42,7 @@
 		questionId: 1
 	  }
 	},
-	comments: {
+    comments: {
 	  1: {
 	    id: 1,
 		body: "Starfishes don't have noses.",
