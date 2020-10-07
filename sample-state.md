@@ -10,13 +10,13 @@
       },
       25: {
         id: 25,
-        username: "patstar@domain.com",
+        email: "patstar@domain.com",
         fname: "Pat",
 	lname: "Star"
       },
     28: {
         id: 28,
-        username: "andychecks@domain.com",
+        email: "andychecks@domain.com",
         fname: "Andy",
 	lname: "Checks"
       },
