@@ -15,7 +15,7 @@
 * `DELETE /api/session` - sign out
 
 ### `questions`
-* `GET /api/questions` - returns relevant questions (filtered by `data`/`params`) and for question search
+* `GET /api/questions` - returns relevant questions and for question search
 * `GET /api/questions/:id` - returns question
 * `POST /api/questions` - creates a question
 
