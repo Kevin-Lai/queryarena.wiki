@@ -9,7 +9,7 @@
   * `ProfileComponent`
   * `QuestionIndex`
     * `QuestionIndexItem`
-* `/question/new`
+* `/questions/new`
   * `QuestionForm`
-* `/question/:questionId`
+* `/questions/:questionId`
   * `QuestionShow`
