@@ -20,8 +20,6 @@
 * `POST /api/questions` - creates a question
 
 ### `answers`
-* `GET /api/answers` - returns relevant answers (filtered by `data`/`params`)
-* `GET /api/answers/:id` - returns answer
 * `POST /api/answers` - creates an answer
 * `PATCH /api/answers/:id` - edit an answer
 * `DELETE /api/answers/:id` - remove an answer
