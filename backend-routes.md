@@ -23,3 +23,5 @@
 * `POST /api/answers` - creates an answer
 * `PATCH /api/answers/:id` - edit an answer
 * `DELETE /api/answers/:id` - remove an answer
+
+Note: answers do not include a `GET` route because we will have these routes render the `api/questions/show.json.jbuilder` view. See [Sample State](sample-state).
