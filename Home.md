@@ -2,7 +2,7 @@ Welcome to the QueryArena wiki!
 
 # QueryArena Design Documents
 
-[QueryArena Live]()
+[QueryArena Live](https://query-arena.herokuapp.com/#/)
 
 * [MVP list](mvp-list)
 * [Schema](schema)
